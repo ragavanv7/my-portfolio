@@ -30,7 +30,7 @@ function Admin() {
 
         try {
             const response = await fetch(
-                'http://localhost:5000/api/admin/login',
+                'https://my-portfolio-g2sv.onrender.com/api/admin/login',
                 {
                     method: 'POST',
                     headers: {
@@ -138,7 +138,7 @@ function Admin() {
 
             // VERIFY WITH BACKEND
             const response = await fetch(
-                'http://localhost:5000/api/admin/phone-login',
+                'https://my-portfolio-g2sv.onrender.com/api/admin/phone-login',
                 {
                     method: 'POST',
                     headers: {

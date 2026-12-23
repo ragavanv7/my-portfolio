@@ -23,7 +23,7 @@ const Contact = () => {
       setStatus('');
 
       const response = await fetch(
-        'http://localhost:5000/api/contacts',
+        'https://my-portfolio-g2sv.onrender.com/api/contacts',
         {
           method: 'POST',
           headers: {

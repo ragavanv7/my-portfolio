@@ -57,7 +57,7 @@ function AdminDashboard() {
             const token = localStorage.getItem('adminToken');
 
             const response = await fetch(
-                `http://localhost:5000/api/contacts/${id}`,
+                `https://my-portfolio-g2sv.onrender.com/api/contacts/${id}`,
                 {
                     method: 'DELETE',
                     headers: {
@@ -139,7 +139,7 @@ function AdminDashboard() {
             const token = localStorage.getItem('adminToken');
 
             const response = await fetch(
-                `http://localhost:5000/api/contacts/${id}`,
+                `https://my-portfolio-g2sv.onrender.com/api/contacts/${id}`,
                 {
                     method: 'PUT',
                     headers: {
@@ -213,7 +213,7 @@ function AdminDashboard() {
                 }
 
                 const response = await fetch(
-                    'http://localhost:5000/api/contacts',
+                    'https://my-portfolio-g2sv.onrender.com/api/contacts',
                     {
                         method: 'GET',
                         headers: {
@@ -268,7 +268,7 @@ function AdminDashboard() {
                 const token = localStorage.getItem('adminToken');
 
                 const response = await fetch(
-                    'http://localhost:5000/api/hiring-requests',
+                    'https://my-portfolio-g2sv.onrender.com/api/hiring-requests',
                     {
                         method: 'GET',
                         headers: {
