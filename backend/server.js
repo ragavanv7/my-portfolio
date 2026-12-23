@@ -13,8 +13,9 @@ const verifyAdmin = require('./middleware/authMiddleware');
 const { initializeApp, cert } = require('firebase-admin/app');
 const { getAuth } = require('firebase-admin/auth');
 
-const serviceAccount = require('./firebase-service-account.json');
-
+const serviceAccount = process.env.FIREBASE_SERVICE_ACCOUNT
+    ? JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)
+    : require('./firebase-service-account.json');
 
 
 const db = require('./db');
@@ -30,7 +31,8 @@ initializeApp({
 app.use(cors({
     origin: [
         'http://localhost:5173',
-        'https://portfolio-admin-auth-8a41c.web.app'
+        'https://portfolio-admin-auth-8a41c.web.app',
+        'https://my-portfolio-2xl4.netlify.app'
     ]
 }));
 
