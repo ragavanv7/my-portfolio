@@ -1,0 +1,78 @@
+
+.hire-container {
+    min-height: calc(100vh - 130px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: #111111;
+    color: white;
+}
+
+.hire-form-box {
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    background: #1b1b1b;
+    border: 2px solid #555;
+    border-radius: 15px;
+}
+
+.hire-form-box h1 {
+    color: #e87529;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.hire-form-box > p {
+    color: #aaa;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.hire-form-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hire-form-box input,
+.hire-form-box textarea {
+    width: 100%;
+    padding: 12px;
+    background: #111;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.hire-form-box input:focus,
+.hire-form-box textarea:focus {
+    border-color: #e87529;
+}
+
+.hire-form-box textarea {
+    resize: vertical;
+}
+
+.hire-form-box button {
+    padding: 13px;
+    background: #e87529;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hire-form-box button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.hire-status {
+    color: #e87529;
+    text-align: center;
+}

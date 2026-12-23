@@ -1,0 +1,146 @@
+
+.projects-section {
+    padding: 70px 50px;
+    min-height: 600px;
+    color: white;
+}
+
+/* Heading */
+
+.projects-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.projects-heading p {
+    color: #e87529;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.projects-heading h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.projects-heading h1 span {
+    color: #e87529;
+}
+
+.projects-heading h4 {
+    color: #999;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* Project grid */
+
+.projects-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Project cards */
+
+.project-card {
+    background: #222;
+    padding: 30px;
+    border: 1px solid #383838;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #e87529;
+    box-shadow: 0 10px 25px rgba(232, 117, 41, 0.12);
+}
+
+/* Card header */
+
+.project-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.project-number {
+    color: #e87529;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.project-icon {
+    font-size: 32px;
+}
+
+/* Category */
+
+.project-category {
+    color: #e87529;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Title */
+
+.project-card h2 {
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* Description */
+
+.project-description {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 100px;
+}
+
+/* Technologies */
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.project-technologies span {
+    background: #333;
+    color: #e87529;
+    border: 1px solid #444;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .projects-section {
+        padding: 40px 20px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-heading h1 {
+        font-size: 32px;
+    }
+
+    .project-description {
+        min-height: auto;
+    }
+
+}

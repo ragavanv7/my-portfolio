@@ -1,0 +1,208 @@
+
+.education-section {
+    padding: 70px 50px;
+    min-height: 600px;
+    color: white;
+}
+
+/* Main heading */
+
+.education-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.education-heading p {
+    color: #e87529;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.education-heading h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.education-heading h1 span {
+    color: #e87529;
+}
+
+.education-heading h4 {
+    color: #999;
+    font-weight: normal;
+}
+
+/* Section headings */
+
+.education-block,
+.certification-block {
+    max-width: 1100px;
+    margin: 0 auto 65px;
+}
+
+.education-subheading {
+    font-size: 25px;
+    margin-bottom: 35px;
+}
+
+.education-subheading span {
+    color: #e87529;
+}
+
+/* Education timeline */
+
+.education-timeline {
+    border-left: 2px solid #e87529;
+    margin-left: 20px;
+    padding-left: 40px;
+}
+
+.education-card {
+    position: relative;
+    background: #222;
+    border: 1px solid #383838;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    transition: 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateX(8px);
+    border-color: #e87529;
+}
+
+.education-number {
+    position: absolute;
+    left: -61px;
+    top: 25px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #e87529;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.education-year {
+    color: #e87529;
+    font-size: 13px;
+}
+
+.education-content h3 {
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.education-content h4 {
+    color: #ddd;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.education-content p {
+    color: #999;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.education-result {
+    display: inline-block;
+    padding: 7px 12px;
+    background: #333;
+    color: #e87529;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+/* Certification cards */
+
+.certification-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.certification-card {
+    background: #222;
+    border: 1px solid #383838;
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.certification-card:hover {
+    transform: translateY(-8px);
+    border-color: #e87529;
+}
+
+.certification-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    color: #e87529;
+    font-weight: bold;
+}
+
+.certification-icon {
+    font-size: 30px;
+}
+
+.certification-card h3 {
+    font-size: 18px;
+    min-height: 50px;
+    margin-bottom: 15px;
+}
+
+.certification-card p {
+    color: #999;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.certification-card h4 {
+    color: #e87529;
+    font-size: 15px;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .certification-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .education-section {
+        padding: 40px 20px;
+    }
+
+    .education-heading h1 {
+        font-size: 30px;
+    }
+
+    .certification-container {
+        grid-template-columns: 1fr;
+    }
+
+    .education-timeline {
+        padding-left: 25px;
+    }
+
+    .education-number {
+        left: -44px;
+        width: 32px;
+        height: 32px;
+        font-size: 11px;
+    }
+
+}

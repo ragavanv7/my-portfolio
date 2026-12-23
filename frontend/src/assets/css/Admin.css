@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+/* ADMIN LOGIN PAGE */
+
+.admin-login-container {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #111111;
+    padding: 30px 20px;
+    color: white;
+}
+
+.admin-login-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background: #1b1b1b;
+    border: 2px solid #555;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* HEADING */
+
+.admin-login-box h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #e87529;
+    font-size: 30px;
+}
+
+.admin-login-box > p {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+/* INPUT FIELDS */
+
+.admin-input-group {
+    margin-bottom: 22px;
+}
+
+.admin-input-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: 600;
+    color: white;
+    font-size: 15px;
+}
+
+.admin-input-group input {
+    width: 100%;
+    padding: 13px;
+    background: #111111;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.admin-input-group input:focus {
+    border-color: #e87529;
+    box-shadow: 0 0 5px rgba(232, 117, 41, 0.4);
+}
+
+.admin-input-group input::placeholder {
+    color: #888;
+}
+
+/* BUTTONS */
+
+.admin-login-box button {
+    width: 100%;
+    padding: 13px;
+    background: #e87529;
+    color: white;
+    border: 1px solid #e87529;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.admin-login-box button:hover {
+    background: #d66520;
+    border-color: #d66520;
+}
+
+.admin-login-box button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* DIVIDER */
+
+.admin-login-divider {
+    text-align: center;
+    margin: 22px 0;
+    color: #999;
+}
+
+/* MOBILE LOGIN BUTTON */
+
+.admin-login-box .mobile-login-button {
+    background: transparent;
+    border: 1px solid #e87529;
+    color: #e87529;
+}
+
+.admin-login-box .mobile-login-button:hover {
+    background: #e87529;
+    color: white;
+}
+
+/* BACK BUTTON */
+
+.admin-login-box .back-login-button {
+    margin-top: 15px;
+    background: #333;
+    border: 1px solid #666;
+    color: white;
+}
+
+.admin-login-box .back-login-button:hover {
+    background: #444;
+}
+
+/* MESSAGE */
+
+.admin-login-box .admin-login-message {
+    margin-top: 18px;
+    margin-bottom: 0;
+    color: #e87529;
+    text-align: center;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* RECAPTCHA */
+
+#recaptcha-container {
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+    .admin-login-container {
+        padding: 20px 15px;
+    }
+
+    .admin-login-box {
+        padding: 25px 20px;
+    }
+
+    .admin-login-box h2 {
+        font-size: 26px;
+    }
+}

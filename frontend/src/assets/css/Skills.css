@@ -1,0 +1,131 @@
+
+.skills-section {
+    padding: 70px 50px;
+    min-height: 600px;
+    color: white;
+}
+
+/* Heading */
+
+.skills-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.skills-heading p {
+    color: #e87529;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.skills-heading h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.skills-heading h1 span {
+    color: #e87529;
+}
+
+.skills-heading h4 {
+    color: #999;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* Skills grid */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Individual card */
+
+.skill-card {
+    background: #222;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: #e87529;
+    box-shadow: 0 10px 25px rgba(232, 117, 41, 0.12);
+}
+
+/* Card top */
+
+.skill-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.skill-number {
+    color: #e87529;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.skill-icon {
+    font-size: 30px;
+}
+
+/* Card heading */
+
+.skill-card h2 {
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+/* Skill tags */
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tag {
+    background: #333;
+    color: #ccc;
+    padding: 9px 13px;
+    border-radius: 5px;
+    font-size: 12px;
+    border: 1px solid #444;
+    transition: 0.3s;
+}
+
+.skill-tag:hover {
+    background: #e87529;
+    color: white;
+    border-color: #e87529;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .skills-section {
+        padding: 40px 20px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-heading h1 {
+        font-size: 32px;
+    }
+}
