@@ -22,10 +22,9 @@ const Navbar = () => {
         
       </ul>
 
-      <a href="mailto:ragavanvenkatesan2002@gmail.com"
-         className="hire-btn">
-        Hire Me
-      </a>
+      <Link to="/hire-me" className="hire-btn">
+    Hire Me
+</Link>
 
     </nav>
   );
