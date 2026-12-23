@@ -4,14 +4,14 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
-import About from './pages/about'
+import About from './pages/About.jsx'
 import Skills from './pages/Skills.jsx';
 import Experience from './pages/Experience.jsx';
 import Projects from './pages/Projects.jsx';
 import Education from './pages/Education.jsx';
 import Contact from './pages/Contact.jsx';
 import Admin from './pages/Admin.jsx';
-import AdminDashboard from './pages/Admindashboard.jsx'
+import AdminDashboard from './pages/AdminDashboard.jsx'
 import ProtectedRoute from './components/ProtectedRoute';
 import HireMe from './pages/HireMe.jsx';
 
