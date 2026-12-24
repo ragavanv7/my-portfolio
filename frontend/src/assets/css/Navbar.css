@@ -1,31 +1,48 @@
+
+/* NAVBAR */
+
 .navbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 20px 40px;
+    padding: 20px 30px;
     background: #111111;
     border: 4px solid #555;
     border-radius: 15px;
     margin: 20px auto;
     max-width: 1150px;
+    width: calc(100% - 40px);
+    box-sizing: border-box;
+    position: relative;
 }
 
 .nav-logo {
     color: #e87529;
     font-size: 25px;
     font-weight: bold;
+    white-space: nowrap;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
 
 .nav-links {
     display: flex;
+    align-items: center;
     list-style: none;
-    gap: 30px;
+    gap: 18px;
+    padding: 0;
+    margin: 0;
 }
 
 .nav-links a {
     color: #ffffff;
     text-decoration: none;
     font-size: 14px;
+    white-space: nowrap;
     transition: 0.3s;
 }
 
@@ -36,7 +53,81 @@
 .hire-btn {
     background: #e87529;
     color: white;
-    padding: 10px 25px;
+    padding: 10px 20px;
     text-decoration: none;
     border-radius: 5px;
+    white-space: nowrap;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 18px 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        width: 100%;
+        background: #111111;
+        border: 2px solid #555;
+        border-radius: 12px;
+        padding: 20px;
+        box-sizing: border-box;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        z-index: 1000;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+    }
+
+    .hire-btn {
+        text-align: center;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        width: calc(100% - 20px);
+        margin: 10px auto;
+        padding: 15px;
+    }
+
+    .nav-logo {
+        font-size: 22px;
+    }
+
 }
